@@ -1,0 +1,16 @@
+[
+    {
+        "policy_number": "POL1001",
+        "customer_name": "Ravi",
+        "policy_type": "Health",
+        "premium": 30000,
+        "active": true
+    },
+    {
+        "policy_number": "POL1002",
+        "customer_name": "Kumar",
+        "policy_type": "Motor",
+        "premium": 20000,
+        "active": true
+    }
+]
